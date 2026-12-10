@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PushSeen — Unseen Reader</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+            padding: 20px;
+        }
+        .card {
+            background-color: #1e293b;
+            padding: 40px 32px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            max-width: 480px;
+            width: 100%;
+        }
+        h1 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            color: #38bdf8;
+            font-size: 2rem;
+        }
+        p {
+            color: #94a3b8;
+            line-height: 1.6;
+            margin: 0 0 24px;
+        }
+        .badge {
+            display: inline-block;
+            background: #0284c7;
+            color: #ffffff;
+            padding: 12px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+        .badge:hover {
+            background: #0369a1;
+            transform: translateY(-1px);
+        }
+        .legal-links {
+            margin-top: 24px;
+            padding-top: 18px;
+            border-top: 1px solid #334155;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+        }
+        .legal-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+        .legal-links a:hover {
+            color: #38bdf8;
+            border-bottom-color: #38bdf8;
+        }
+        .separator {
+            color: #475569;
+            user-select: none;
+        }
+        .footer {
+            margin-top: 14px;
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>PushSeen</h1>
+        <p>Read notifications and messages incognito. Complete privacy and local data encryption.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.dev.pushup" class="badge">Get it on Google Play</a>
+
+        <nav class="legal-links" aria-label="Legal documents">
+            <a href="https://scriptinua.github.io/my-PushSeen-docs/privacy.html">Privacy Policy</a>
+            <span class="separator">&bull;</span>
+            <a href="https://scriptinua.github.io/my-PushSeen-docs/eula.html">Terms / EULA</a>
+        </nav>
+
+        <div class="footer">
+            &copy; PushSeen Official
+        </div>
+    </div>
+</body>
+</html>
